@@ -160,3 +160,10 @@ vite.config.ts.timestamp-*
 
 # Renders
 output/
+
+# Python data collection
+/model/.venv/
+/model/data/
+/model/presets/**/*.bin
+**/__pycache__/
+*.py[cod]
